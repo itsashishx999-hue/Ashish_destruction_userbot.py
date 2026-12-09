@@ -59,7 +59,7 @@ if not raw_mongo:
 MONGO_URI = raw_mongo
 print(f"✅ [DATABASE] Connected to: {MONGO_URI.split('@')[-1] if '@' in MONGO_URI else 'Custom Mongo Host'}")
 
-FORCE_CHANNEL = "ll_NAGUMO_lll"
+FORCE_CHANNEL = "ll_ASHISH_SUPPORT_ll"
 OWNER_USERNAME = "ll_YOUR_NAGUMO_ll"
 
 BRAND = "ᴀꜱʜɪꜱʜ x ʜᴏꜱᴛᴇʀ"
